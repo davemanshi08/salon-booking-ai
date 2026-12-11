@@ -1,0 +1,8 @@
+bin/
+obj/
+node_modules/
+dist/
+*.user
+.vs/
+TestResults/
+web/package-lock.json

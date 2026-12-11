@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "salon-booking": {
+      "command": "dotnet",
+      "args": ["run", "--project", "src/Salon.Mcp"],
+      "env": { "SALON_API_URL": "http://localhost:5090/" }
+    }
+  }
+}
